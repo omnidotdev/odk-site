@@ -59,8 +59,9 @@ const Header = () => {
           <div className="flex items-center gap-6">
             <InternalLink to="/" variant="unstyled" className="-ml-4">
               <span className="flex items-center gap-3">
+                {/* Synced catalog logo (`bun brand:sync`) */}
                 <img
-                  src="/favicon.svg"
+                  src="/brand/mark.svg"
                   alt=""
                   aria-hidden="true"
                   className="h-10 w-10 shrink-0"

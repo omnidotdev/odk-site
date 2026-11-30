@@ -7,9 +7,9 @@
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
+    "brand:sync": "bun scripts/syncBrand.ts",
     "serve": "vite preview",
     "start": "node .output/server/index.mjs",
-    "icons:generate": "bun scripts/generateIcons.ts",
     "format": "biome format --write",
     "lint": "biome lint",
     "check": "biome check --diagnostic-level=error src",
@@ -26,6 +26,7 @@
     "@biomejs/biome": "2.3.11",
     "@faker-js/faker": "^10.2.0",
     "@happy-dom/global-registrator": "^20.0.11",
+    "@omnidotdev/providers": "github:omnidotdev/providers#v0.17.2",
     "@playwright/test": "^1.57.0",
     "@tanstack/devtools-vite": "^0.4.0",
     "@tanstack/react-devtools": "0.9.0",
