@@ -2,6 +2,9 @@
  * Application configuration.
  */
 const app = {
+  // Product id in the omni-api catalog SSOT (`catalog/products.ts` `id`).
+  // `bun brand:sync` pulls this product's logo kit into `public/brand`
+  productId: "odk",
   name: "ODK - Omni Development Kit",
   // Catalog symbol, mirrors the omni-api catalog SSOT
   icon: "🇴",
